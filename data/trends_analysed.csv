@@ -1,0 +1,80 @@
+post_id,title,category,score,num_comments,author,collected_at,engagement,is_popular
+47618189,Tailscale's new macOS home,technology,411,198,tosh,2026-04-03 12:07:07,1.4817518248175183,True
+47617415,Good ideas do not need lots of lies in order to gain public acceptance (2008),technology,223,88,sedev,2026-04-03 12:07:07,1.3946188340807175,True
+47562455,The True Shape of Io's Steeple Mountain,technology,5,0,carlosjobim,2026-04-03 12:07:07,1.0,False
+47617376,OpenAI Acquires TBPN,technology,191,154,surprisetalk,2026-04-03 12:07:07,1.8062827225130889,True
+47621792,Post Mortem: axios NPM supply chain compromise,technology,78,42,Kyro38,2026-04-03 12:07:07,1.5384615384615383,False
+47620933,Memo: A language that remembers only the last 12 lines of code,technology,43,17,notem,2026-04-03 12:07:07,1.3953488372093024,False
+47615490,Artemis computer running two instances of MS outlook; they can't figure out why,technology,375,284,mooreds,2026-04-03 12:07:07,1.7573333333333334,True
+47612724,Lemonade by AMD: a fast and open source local LLM server using GPU and NPU,technology,487,107,AbuAssar,2026-04-03 12:07:07,1.219712525667351,True
+47596739,Mercor says it was hit by cyberattack tied to compromise LiteLLM,technology,141,43,jackson-mcd,2026-04-03 12:07:07,1.3049645390070923,False
+47611921,Significant raise of reports,technology,292,149,stratos123,2026-04-03 12:07:07,1.5102739726027399,True
+47620039,"Reporting potholes with an ESP32, LoRA, and AI",technology,14,0,flakespancakes,2026-04-03 12:07:07,1.0,False
+47615876,The case for zero-error horizons in trustworthy LLMs,technology,71,100,daigoba66,2026-04-03 12:07:07,2.408450704225352,False
+47612558,Enabling Codex to Analyze Two Decades of Hacker News Data,technology,77,30,ronfriedhaber,2026-04-03 12:07:07,1.3896103896103895,False
+47609694,Email obfuscation: What works in 2026?,technology,346,96,jaden,2026-04-03 12:07:07,1.2774566473988438,True
+47620381,AWS has officially removed all EC2 instances in Bahrain from their docs,technology,44,1,mirzap,2026-04-03 12:07:07,1.0227272727272727,False
+47621937,Show HN: A Minimal Basic Inspired by Brainfuck,technology,5,0,ADavison2560,2026-04-03 12:07:07,1.0,False
+47619322,A $20/month user costs OpenAI $65 in compute. AI video is a money furnace,technology,63,37,Aedelon,2026-04-03 12:07:07,1.5873015873015874,False
+47617217,Show HN: I tested 15 free AI models at building real software on a $25/year VPS,technology,19,3,j0rg3,2026-04-03 12:07:07,1.1578947368421053,False
+47557385,The revenge of the data scientist,technology,170,36,hamelsmu,2026-04-03 12:07:07,1.2117647058823529,True
+47622941,Iran targeted Amazon data centers,technology,6,7,ranit,2026-04-03 12:07:07,2.166666666666667,False
+47620155,Marc Andreessen Is Right That AI Isn't Killing Jobs. Interest Rate Hikes Are,technology,31,7,bigbobbeeper,2026-04-03 12:07:07,1.2258064516129032,False
+47610245,Things I Think I Think... Preferring Local OSS LLMs,technology,43,9,zdw,2026-04-03 12:07:07,1.2093023255813953,False
+47571183,Show HN: CLI to order groceries via reverse-engineered REWE API (Haskell),technology,197,81,wazHFsRy,2026-04-03 12:07:07,1.4111675126903553,True
+47599510,"Random numbers, Persian code: A mysterious signal transfixes radio sleuths",technology,126,120,thinkingemote,2026-04-03 12:07:07,1.9523809523809523,False
+47615002,Qwen3.6-Plus: Towards real world agents,worldnews,486,173,pretext,2026-04-03 12:07:07,1.3559670781893005,True
+47615756,Renewables reached nearly 50% of global electricity capacity last year,worldnews,265,125,Growtika,2026-04-03 12:07:07,1.4716981132075473,True
+47618221,The Australian government has announced gambling advertising reforms,worldnews,116,85,gostsamo,2026-04-03 12:07:07,1.7327586206896552,False
+47541746,Show HN: Forkrun – NUMA-aware shell parallelizer (50×–400× faster than parallel),worldnews,149,41,jkool702,2026-04-03 12:07:07,1.2751677852348993,False
+47577761,Fedware: Government apps that spy harder than the apps they ban,worldnews,680,278,speckx,2026-04-03 12:07:07,1.4088235294117646,True
+47613668,Show HN: Abject: the first self-aware object runtime,worldnews,9,2,mempko,2026-04-03 12:07:07,1.2222222222222223,False
+47578572,Turning a MacBook into a touchscreen with $1 of hardware (2018),worldnews,407,230,HughParry,2026-04-03 12:07:07,1.5651105651105652,True
+47601310,"Iran war sparks renewables boom as Europeans rush to buy solar, heat pumps, EVs",worldnews,85,116,vrganj,2026-04-03 12:07:07,2.364705882352941,False
+47612035,UK Government unveils rules to end subscription traps,worldnews,25,6,_____k,2026-04-03 12:07:07,1.24,False
+47557299,Hardware Image Compression,worldnews,72,15,luu,2026-04-03 12:07:07,1.2083333333333333,False
+47621842,"Climate change may produce ""fast-food"" phytoplankton",worldnews,7,1,gmays,2026-04-03 12:07:07,1.1428571428571428,False
+47540833,Hold on to Your Hardware,worldnews,661,533,LucidLynx,2026-04-03 12:07:07,1.8063540090771557,True
+47620833,"Trump: ""We're fighting wars. We can't take care of day care""",worldnews,14,11,dryarzeg,2026-04-03 12:07:07,1.7857142857142856,False
+47610604,Qwen3.6-Plus: Towards Real World Agents,worldnews,20,4,meetpateltech,2026-04-03 12:07:07,1.2,False
+47609564,Steam on Linux Use Skyrocketed Above 5% in March,sports,731,340,hkmaxpro,2026-04-03 12:07:07,1.4651162790697674,True
+47620867,Proton Workspace: An encrypted suite for team collaboration,sports,24,1,teekert,2026-04-03 12:07:07,1.0416666666666667,False
+47575403,CodingFont: A game to help you pick a coding font,sports,491,236,nvahalik,2026-04-03 12:07:07,1.4806517311608962,True
+47607775,"""Special 301"" Comments on Nintendo Game Piracy in Asia and Latin America (1994)",sports,7,0,Lammy,2026-04-03 12:07:07,1.0,False
+47556033,rpg.actor Game Jam,sports,80,6,Kye,2026-04-03 12:07:07,1.075,False
+47604155,SpaceX files to go public,science,387,558,nutjob2,2026-04-03 12:07:07,2.441860465116279,True
+47607394,SolveSpace (open source 2D/3D CAD) working on Windows 2000 (2025),science,39,6,ruevs,2026-04-03 12:07:07,1.1538461538461537,False
+47620442,NASA: Artemis II Real time tracking with multiple views,science,10,0,ColinWright,2026-04-03 12:07:07,1.0,False
+47572878,How-to guide: Commissioning a Sensor Physics R&D Lab,science,41,4,MagneLauritzen,2026-04-03 12:07:07,1.0975609756097562,False
+47578086,Vulnerability research is cooked,science,255,168,pedro84,2026-04-03 12:07:07,1.6588235294117646,True
+47588349,GitHub Monaspace Case Study,science,146,49,homebrewer,2026-04-03 12:07:07,1.3356164383561644,False
+47586614,Open source CAD in the browser (Solvespace),science,369,125,phkahler,2026-04-03 12:07:07,1.3387533875338753,True
+47548164,"Researchers find 3,500-year-old loom that reveals textile revolution",science,132,20,geox,2026-04-03 12:07:07,1.1515151515151516,False
+47609883,"Salomi, a research repo on extreme low-bit transformer quantization",science,12,4,Edward9055,2026-04-03 12:07:07,1.3333333333333333,False
+47609725,Show HN: NASA Artemis II Mission Timeline Tracker,science,91,16,AustinDev,2026-04-03 12:07:07,1.1758241758241759,False
+47585860,"In Expanding de Sitter Space, Quantum Mechanics Gets More Elusive",science,32,2,pseudolus,2026-04-03 12:07:07,1.0625,False
+47621934,SpaceX has held talks with Saudi fund for $5B investment in IPO,science,9,4,geox,2026-04-03 12:07:07,1.4444444444444444,False
+47546911,Capability-Based Security for Redox: Namespace and CWD as Capabilities,science,65,9,ejplatzer,2026-04-03 12:07:07,1.1384615384615384,False
+47560959,Show HN: Home Maker: Declare Your Dev Tools in a Makefile,entertainment,25,12,sthottingal,2026-04-03 12:07:07,1.48,False
+47621438,Show HN: Made a little Artemis II tracker,entertainment,76,30,codingmoh,2026-04-03 12:07:07,1.3947368421052633,False
+47612601,"Sweden goes back to basics, swapping screens for books in the classroom",entertainment,802,393,novaRom,2026-04-03 12:07:07,1.4900249376558603,True
+47615844,Show HN: A P2P messenger with dual network modes (Fast and Tor),entertainment,33,18,Realman78,2026-04-03 12:07:07,1.5454545454545454,False
+47618247,Show HN: SyNumpy – a Header only C++17 library for working with NumPy Arrays,entertainment,17,3,symisc_devel,2026-04-03 12:07:07,1.1764705882352942,False
+47612321,Show HN: I built a DNS resolver from scratch in Rust – no DNS libraries,entertainment,92,53,rdme,2026-04-03 12:07:07,1.5760869565217392,False
+47606560,"Show HN: Dull – Instagram Without Reels, YouTube Without Shorts (iOS)",entertainment,141,110,kasparnoor,2026-04-03 12:07:07,1.7801418439716312,False
+47612277,Almighty Lisp: Lisp and Emacs Essentials Book,entertainment,59,4,nemoniac,2026-04-03 12:07:07,1.0677966101694916,False
+47557921,Show HN: Git bayesect – Bayesian Git bisection for non-deterministic bugs,entertainment,329,43,hauntsaninja,2026-04-03 12:07:07,1.1306990881458967,True
+47574871,"Show HN: Zerobox – Sandbox any command with file, network, credential controls",entertainment,136,90,afshinmeh,2026-04-03 12:07:07,1.6617647058823528,False
+47589856,Show HN: Postgres extension for BM25 relevance-ranked full-text search,entertainment,197,56,tjgreen,2026-04-03 12:07:07,1.284263959390863,True
+47613156,ReactOS Shows Improved Stability and 64-Bit Support at Chemnitz Linux Days 2026,entertainment,68,23,jeditobe,2026-04-03 12:07:07,1.3382352941176472,False
+47603966,Show HN: Flight-Viz – 10K flights on a 3D globe in 3.5MB of Rust+WASM,entertainment,82,45,coolwulf,2026-04-03 12:07:07,1.548780487804878,False
+47616475,Haunting Photos Show the Aftermath of the Kursk Submarine Disaster in 2000,entertainment,28,0,mooreds,2026-04-03 12:07:07,1.0,False
+47566143,My MacBook keyboard is broken and it's insanely expensive to fix,entertainment,381,535,TobiasBerg,2026-04-03 12:07:07,2.404199475065617,True
+47609372,"Show HN: Semantic atlas of 188 constitutions in 3D (30k articles, embeddings)",entertainment,10,3,joaoli131,2026-04-03 12:07:07,1.3,False
+47555035,"Show HN: Loreline, narrative language transpiled via Haxe: C++/C#/JS/Java/Py/Lua",entertainment,73,21,jeremyfa,2026-04-03 12:07:07,1.2876712328767124,False
+47588324,Show HN: Sundial – a new way to look at a weather forecast,entertainment,60,25,izaidi,2026-04-03 12:07:07,1.4166666666666667,False
+47575061,"Show HN: QWERTY mini Pro – Why a 2-row, 16-key keyboard works better",entertainment,8,7,QWERTYmini,2026-04-03 12:07:07,1.875,False
+47603534,A new way to measure poverty shows the US falling behind Europe,entertainment,97,82,_DeadFred_,2026-04-03 12:07:07,1.8453608247422681,False
+47558094,Show HN: QuickBEAM – run JavaScript as supervised Erlang/OTP processes,entertainment,110,16,dannote,2026-04-03 12:07:07,1.1454545454545455,False
+47567049,Show HN: Crazierl – An Erlang Operating System,entertainment,72,14,toast0,2026-04-03 12:07:07,1.1944444444444444,False
+47563103,"Show HN: BreezePDF – Free, in-browser PDF editor",entertainment,96,45,philjohnson,2026-04-03 12:07:07,1.46875,False
